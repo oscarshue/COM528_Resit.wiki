@@ -1,3 +1,3 @@
 # Class Diagram
-![image](https://user-images.githubusercontent.com/57144783/175313996-2d7622af-a3b0-49a3-8e64-8fa1dbb364f9.png)
+![ClassDiagrams drawio](https://user-images.githubusercontent.com/57144783/175328190-5692ed9e-c229-46b7-8123-167a6bc4dff1.png)
 _Subject to change depending on features added_
